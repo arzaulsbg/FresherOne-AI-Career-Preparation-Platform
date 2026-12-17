@@ -402,8 +402,8 @@ Base Gateway Address: `http://localhost:6000`
 ## 👤 Author
 
 **Mohd. Arzaul Haque**
-- **Project**: ANCircle Food Delivery Platform
-- **Role**: Software Engineer
+- **Project**: FresherOne- An AI-powered career preparation platform 
+- **Role**: AI/ML Engineer
 
 ---
 ## 📄 License
