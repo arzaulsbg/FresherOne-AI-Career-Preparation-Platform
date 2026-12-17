@@ -42,7 +42,7 @@ function LoginModel({ onClose ,setUser}) {
 
                     <h2 className='text-lg font-bold text-center mb-2 text-white'>
                         Sign In to {" "}
-                        <span className='font-extrabold text-lg tracking-tight text-white'>FresherAI</span>
+                        <span className='font-extrabold text-lg tracking-tight text-white'>FresherOne</span>
                     </h2>
                     <p className='text-white/45 text-center text-xs'>
                         Continue your AI interview journey
